@@ -1,0 +1,15 @@
+node_modules
+# Keep environment variables out of version control
+.env
+
+/generated/prisma
+
+# Build artifacts
+dist/
+build/
+
+# IDE and System files
+.DS_Store
+.idea/
+.dart_tool/
+
